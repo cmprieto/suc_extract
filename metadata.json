@@ -1,0 +1,6 @@
+{
+  "name": "Replanteo FTTH · Extractor SUC",
+  "description": "Aplicación móvil para técnicos de replanteos FTTH que analiza planos SUC en PDF con trazado fluorescente y genera el recorrido editable en .TXT por tramos y subtramos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
